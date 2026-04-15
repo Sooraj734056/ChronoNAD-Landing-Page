@@ -1,0 +1,6 @@
+- [x] Update MUI Grid components in MyAppointments.js to Grid v2 syntax
+- [x] Update MUI Grid components in Profile.js to Grid v2 syntax
+- [x] Update MUI Grid components in DoctorDetails.js to Grid v2 syntax
+- [x] Update MUI Grid components in BookAppointment.js to Grid v2 syntax
+- [ ] Investigate and fix 401 Unauthorized errors for API calls
+- [ ] Fix out-of-range value in select component for doctor selection
